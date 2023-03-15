@@ -24,8 +24,8 @@ class INVENTORYPLUGIN_API IInventoryGameStateInterface
 	// Add interface functions to this class. This is the class that will be inherited to implement this interface.
 public:
 	UFUNCTION(BlueprintCallable)
-	virtual FInventoryItem FetchItemFromID(int32 ID) = 0;
+	virtual UInventoryItemBase* FetchItemFromID(int32 ID) = 0;
 
 	UFUNCTION(BlueprintCallable)
-	virtual void RegisterItem(const FInventoryItem& NewItem) = 0;
+	virtual void RegisterItem(UInventoryItemBase* NewItem) = 0;
 };
